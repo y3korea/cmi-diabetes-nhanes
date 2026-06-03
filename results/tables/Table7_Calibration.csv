@@ -1,0 +1,4 @@
+Model,AUC,Brier,HL chi2,HL p
+SMOTEENN GB,0.796,0.182,1372.0,<0.001
+No-resampling GB,0.794,0.135,48.6,<0.001
+SMOTEENN + isotonic,0.779,0.134,30.0,<0.001

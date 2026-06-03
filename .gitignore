@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# pipeline runtime outputs (a reference copy lives in results/)
+output/
+*_df_checkpoint.pkl
+
+# OS
+.DS_Store

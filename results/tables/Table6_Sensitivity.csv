@@ -1,0 +1,12 @@
+Analysis,Index,OR (95%CI),p
+SA-1 Age 20-75 (n=6744),CMI,1.42 (1.29-1.56),<0.001
+SA-1 Age 20-75 (n=6744),VAI,1.38 (1.26-1.50),<0.001
+SA-1 Age 20-75 (n=6744),DI_GM,0.86 (0.77-0.95),0.003
+SA-1 Age 20-75 (n=6744),AISI,1.32 (1.12-1.56),<0.001
+SA-2 Trim 1-99% (n=6879),CMI,1.82 (1.57-2.10),<0.001
+SA-2 Trim 1-99% (n=6879),VAI,1.66 (1.46-1.90),<0.001
+SA-2 Trim 1-99% (n=6879),DI_GM,0.88 (0.79-0.97),0.010
+SA-2 Trim 1-99% (n=6879),AISI,1.58 (1.34-1.86),<0.001
+SA-3 Resampling,SMOTEENN,—,AUC=0.796
+SA-3 Resampling,SMOTE only,—,AUC=0.790
+SA-3 Resampling,No resampling,—,AUC=0.794
